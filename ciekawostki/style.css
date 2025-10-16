@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0a0a0a;
+    color: white;
+    overflow-x: hidden;
+    height: 100%;
+}
+
+.header {
+    padding: 10px;
+    left: 0;
+    width: 100%;
+    top: 0;
+    position: absolute;
+    z-index: 10;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 0 2rem;
+    background: rgba(255,255,255,0);
+    transition: all 0.5s ease;
+    z-index: 10;
+}
+
+.navbar.sticky {
+    justify-content: space-between;
+    background: rgba(0,0,0,0.85);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.navbar.sticky .logo {
+    display: flex;
+}
+
+.navbar.sticky .logo * {
+    display: inline;
+}
+
+.logo span {
+    margin-left: 5px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    display: block;
+    place-items: center; 
+    height: 200px;
+    transition: all 0.5s ease;
+}
+
+.links {
+    display: flex;
+    gap: 2rem;
+    transition: all 0.5s ease;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #f0a500;
+    transform: translateY(-2px);
+    transition: all 0.3s;
+}
+
+
+.fun-facts-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 20px;
+}
+
+.fun-fact {
+  background: rgba(0,0,0,0.5);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fun-fact img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.fun-fact h2 {
+  font-size: 1.2rem;
+  margin: 10px 0 5px;
+  color: #ffd700;
+}
+
+.fun-fact p {
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* efekt hover */
+.fun-fact:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+/* responsywność */
+@media(max-width: 1024px) {
+  .fun-facts-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 600px) {
+  .fun-facts-container {
+    grid-template-columns: 1fr;
+  }
+}

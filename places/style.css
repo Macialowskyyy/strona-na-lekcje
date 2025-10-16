@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0a0a0a;
+    color: white;
+    overflow-x: hidden;
+    height: 100%;
+}
+
+.header {
+    padding: 10px;
+    left: 0;
+    width: 100%;
+    top: 0;
+    position: absolute;
+    z-index: 10;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 0 2rem;
+    background: rgba(255,255,255,0);
+    transition: all 0.5s ease;
+    z-index: 10;
+}
+
+.navbar.sticky {
+    justify-content: space-between;
+    background: rgba(0,0,0,0.85);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.navbar.sticky .logo {
+    display: flex;
+}
+
+.navbar.sticky .logo * {
+    display: inline;
+}
+
+.logo span {
+    margin-left: 5px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    display: block;
+    place-items: center; 
+    height: 200px;
+    transition: all 0.5s ease;
+}
+
+.links {
+    display: flex;
+    gap: 2rem;
+    transition: all 0.5s ease;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #f0a500;
+    transform: translateY(-2px);
+    transition: all 0.3s;
+}
+
+
+.grid-5 {
+  display: grid;
+  padding-top: 20px;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 20px;
+  max-width: 1200px;  
+  margin: 0 auto; 
+}
+
+.grid-5 img {
+  width: 100%;
+  height: 380px;
+  border-radius: 8px 0 0 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  object-fit: cover;
+}
+
+
+b {
+    background: linear-gradient(135deg, #fff 0%, #ffd700 50%, #ff8c00 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: fadeIn 2s ease-out;
+}
+
+.container {
+  margin: 90px auto;
+}
